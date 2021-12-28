@@ -12,9 +12,16 @@
  - While running the BFS algo go thourgh all the nei
 
 # centerPoint: 
-...
+
+ - We'll start by checking that the graph is connected
+
+ - Afterwards we'll use the Dijkstra's Algorithm on every node in the graph and look for the maximal edge
+
+ - We'll go through all of the recieved maximal edges and pick the minimal one.
+   the chosen node represents the center of the given graph
 
 # TSP:
+
 - Go through the city list and create a shortest path dictionary using the shortest path algorithm, the dictionary contains the shortest path between 
   each node in the cities list to another node in the city list.
 
