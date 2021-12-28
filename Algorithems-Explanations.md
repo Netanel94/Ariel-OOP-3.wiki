@@ -8,8 +8,14 @@
 - if both of the flags return True the graph is connected.
 
 # Shortest Path:
- - Run a BFS Algorithem on the source node
- - While running the BFS algo go thourgh all the nei
+
+ - Start by setting each node's tag to -1 whilst the source node tag is getting set to 0.
+   (In this function tag represents the distance of the calculated path between the given source to another node in the graph)
+
+ - Go through the source node out nodes list (all nodes that are being pointed by the source node) and check the distance, afterwards update the out node 
+   tag to be the distance between it and the source node.
+
+ - When arriving to the destination node pick out the minimal path and it's length and return it.
 
 # centerPoint: 
 
