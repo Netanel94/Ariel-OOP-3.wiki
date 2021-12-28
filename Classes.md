@@ -51,6 +51,7 @@
 | add_node |Attempts to add a node to the Graph|
 | remove_node |Attempts to remove a node from the Graph  |
 | get_edge|Returns a Float marking the weight between two Nodes  |
+| remove_edge|Removing an Edge from the graph |
 
 ***GraphAlgo***
 ***Fields :***
@@ -64,9 +65,17 @@
 |load_from_json  |Attempts to load a Graph from a given Json File  |
 |save_to_json  |Attempts to save a Graph to a given String representing the file's name  |
 |shortest_path  |Finds the shortest path between two given node ids, after finding the shortest path we're returning it via List  |
-|connected_component  |Finds a specific connected component via given node id  |
-|connected_components  |Finds all the SCC(Strongly Connected Components) inside a given graph, then returning them as a List  |
+|isConeected  |Finds if the graph is Connected via BFS inspiered algorithem|
+|centerPoint  |Finds the center point of the graph|
+|dijkstra|implemting the dijkstra algorithem |
+|sort_queue|sorting a dictionary|
+|TSP|Returning a list of the best path from a given list of nodes|
+|create_path_dict|creating a dictionary of all the shortest paths from each node to each node given a list of nodes|
+|create_val |creating the valua in your permatuation dictionary|
+|create_all_list_permutations  |creating a dictionary that has all the possible ways u can arrange a list (giving all the permutations of a given list)|
+|choose_best_path|returing the best path you can find out of the permutation dictionary|
 |plot_graph  |The graph's GUI  |
 |transpose_graph  |Attempts to transpose a graph, transposes it's edges ddirections  |
 |graph_reset  |Attempts to reset all of the node's tags |
+
 
