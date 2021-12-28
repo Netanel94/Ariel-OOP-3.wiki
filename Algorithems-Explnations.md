@@ -1,11 +1,11 @@
-#isConnected:
+# isConnected:
 sssssss
 
-#Shortest Path:
+# Shortest Path:
 .....
 
-#centerPoint: 
+# centerPoint: 
 ...
 
-#TSP:
+# TSP:
 .....
