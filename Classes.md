@@ -53,7 +53,6 @@
 | get_edge|Returns a Float marking the weight between two Nodes  |
 
 ***GraphAlgo :***
-
 ***Fields :***
 
 	graph = DiGraph object representing the graph which we're going to work on.
