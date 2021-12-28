@@ -52,7 +52,7 @@
 | remove_node |Attempts to remove a node from the Graph  |
 | get_edge|Returns a Float marking the weight between two Nodes  |
 
-***GraphAlgo :***
+***GraphAlgo***
 ***Fields :***
 
 	graph = DiGraph object representing the graph which we're going to work on.
