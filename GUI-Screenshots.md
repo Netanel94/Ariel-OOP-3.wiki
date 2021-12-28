@@ -16,14 +16,14 @@
 
 # A4:
 
-![enter image description ssad](
+![enter image description ssad](https://i.imgur.com/2151QQB.png)
 
 # A5:
 
-![enter image description ssad]
+![enter image description ssad](https://i.imgur.com/2nxML5e.png)
 
-# T0:
+# T0 - (Random Generated Graph) :
 
-![enter image description ssad]
+![enter image description ssad](https://i.imgur.com/Q00Z5n2.png)
 
 
