@@ -5,4 +5,4 @@
 
 **heres an example:**
 
-  ![]https://i.imgur.com/zgEuZtM.png
+  ![](https://i.imgur.com/zgEuZtM.png)
